@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Ayush Kumar Shinde
 
-### Full Stack Developer \| MERN Stack \| Next.js \| TypeScript
+### Full Stack Developer
 
 I'm a Full Stack Developer based in **Raipur, Chhattisgarh, India**,
 passionate about building real-world web applications, real-time
@@ -81,6 +81,8 @@ Socket.IO, Razorpay
     watermark/background removal.
 -   Uses browser-based technologies for client-side media processing.
 
+-   **Live Demo:** [Edit Studio](https://edit-studio-beta.vercel.app/)
+
 
 ## ⚙️ Tech Stack
 
@@ -151,18 +153,6 @@ Chhattisgarh Swami Vivekanand Technical University (CSVTU) \|
 
 ------------------------------------------------------------------------
 
-## 📊 GitHub Stats
-
-![GitHub
-Streak](https://nirzak-streak-stats.vercel.app/?user=ayushshinde13&theme=dark&hide_border=false)
-
-![Top
-Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ayushshinde13&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
-![GitHub
-Stats](https://github-readme-stats.vercel.app/api?username=ayushshinde13&show_icons=true&theme=dark&hide_border=false)
-
-------------------------------------------------------------------------
 
 ## 🤝 Let's Connect
 
